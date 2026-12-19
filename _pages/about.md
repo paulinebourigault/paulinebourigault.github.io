@@ -18,31 +18,36 @@ announcements:
 
 ## Verified reasoning
 
-**[LeanPolish: Verified Supervision for Lean Proof Compression](https://arxiv.org/abs/2609.38384)** — *Preprint, 2026*  
+**[LeanPolish: Verified Supervision for Lean Proof Compression](https://arxiv.org/abs/2609.38384)**  
+**Pauline Bourigault** · *ICLR 2027*  
 [Paper](https://arxiv.org/abs/2609.38384) · [Code](https://github.com/paulinebourigault/leanpolish) · [Dataset](https://huggingface.co/datasets/leanpolish-anon/lean-proof-compression)  
 Training on verified Lean 4 proof edits can look strong because of search shortcuts; complete-candidate evaluations separate real gains from these artifacts. We release 33k verified proof edits and 66k failed attempts.
 
-**[CovCal: Risk-Controlled Lean-as-Judge](https://arxiv.org/abs/2605.28365)** — *ICML AI for Math Workshop, 2026*  
+**[CovCal: Risk-Controlled Lean-as-Judge](https://arxiv.org/abs/2605.28365)**  
+**Pauline Bourigault**, Xiaotong Ji, Matthieu Zimmer, Rasul Tutunov, Haitham Bou-Ammar · *ICML AI for Math Workshop, 2026*  
 [Paper](https://arxiv.org/abs/2605.28365) · [Code](https://github.com/paulinebourigault/covcal-lean)  
 A correct Lean proof can still misrepresent the original question. CovCal calibrates partial formal evidence to accept or abstain on answers, and shows when autoformalization coverage makes this feasible.
 
 **[Kimina-Prover Preview](https://arxiv.org/abs/2504.11354)** — *Collaborative project, Project Numina / Moonshot AI*  
 [Technical report](https://arxiv.org/abs/2504.11354) · [Code](https://github.com/MoonshotAI/Kimina-Prover-Preview)  
-I contributed to training, inference and proof-search workflows, including the 8B training configuration later adopted for the 72B model.
+A large formal reasoning model trained with reinforcement learning that iteratively generates and refines Lean 4 proofs with a structured reasoning pattern, reaching 80.7% on miniF2F (pass@8192) with performance scaling with model size.
 
 ## Reinforcement learning and tail-risk evaluation
 
-**[Tail-Influence Sampling for CVaR Policy Evaluation](https://arxiv.org/abs/2609.38096)** — *Preprint, 2026*  
-[Paper](https://arxiv.org/abs/2609.38096) · [Code](https://github.com/paulinebourigault/TIS)  
-Influence-based allocation of a fixed query budget for CVaR evaluation, with oracle asymptotic efficiency, evaluated on CliffWalking and frozen LLM review workflows.
-
-**[Coverage Cliffs in Off-Policy Quantile Certification](https://arxiv.org/abs/2610.22565)** — *Preprint, 2026; earlier version at ICML Workshop on RL from World Feedback*  
+**[Coverage Cliffs in Off-Policy Quantile Certification](https://arxiv.org/abs/2610.22565)**  
+**Pauline Bourigault**, Emmanuelle Bourigault · *Preprint, 2026; earlier version at ICML Workshop on RL from World Feedback*  
 [Paper](https://arxiv.org/abs/2610.22565) · [Code](https://github.com/paulinebourigault/coverage-cliffs)  
 TailCert certifies tail quantiles of policies selected from logged bandit data, and shows that discarding action identities in weighted CDF summaries creates a **coverage cliff** that keeping action counts removes.
 
+**[Tail-Influence Sampling for CVaR Policy Evaluation](https://arxiv.org/abs/2609.38096)**  
+**Pauline Bourigault**, Xiaotong Ji, Matthieu Zimmer, Rasul Tutunov, Haitham Bou-Ammar · *Preprint, 2026*  
+[Paper](https://arxiv.org/abs/2609.38096) · [Code](https://github.com/paulinebourigault/TIS)  
+Influence-based allocation of a fixed query budget for CVaR evaluation, with oracle asymptotic efficiency, evaluated on CliffWalking and frozen LLM review workflows.
+
 ## AI agent verification
 
-**[VoiceAgentGuard: Contract-Gated Tool Release for Production Voice Agents](https://aclanthology.org/2026.emnlp-industry.195/)** — *EMNLP 2026*  
+**[VoiceAgentGuard: Contract-Gated Tool Release for Production Voice Agents](https://aclanthology.org/2026.emnlp-industry.195/)**  
+Emmanuelle Bourigault, **Pauline Bourigault** · *EMNLP 2026*  
 [Paper](https://aclanthology.org/2026.emnlp-industry.195/) · [Code](https://github.com/paulinebourigault/voiceagentguard)  
 Every tool call a voice agent proposes must pass an auditable contract gate before it runs, blocking unsafe private reads and state changes.
 
@@ -77,6 +82,6 @@ vcore computes what a GitHub-workflow coding agent's configuration lets it do, a
 **Medical imaging**
 
 - **[Timing of Hypoxia PET/CT Imaging after 18F-Fluoromisonidazole Injection in NSCLC Patients](https://www.nature.com/articles/s41598-022-26199-7)**  
-  **Pauline Bourigault**, Michael Skwarski, Ruth E. Macpherson, Geoff S. Higgins, Daniel McGowan · *Scientific Reports, 2022*
+  **Pauline Bourigault**, Michael Skwarski, Ruth E. Macpherson, Geoff S. Higgins, Daniel McGowan · *Nature Scientific Reports, 2022*
 - **[Investigation of Atovaquone-Induced Spatial Changes in Tumour Hypoxia](https://link.springer.com/article/10.1186/s13550-021-00871-x)**  
   **Pauline Bourigault**, Michael Skwarski, Ruth E. Macpherson, Geoff S. Higgins, Daniel McGowan · *EJNMMI Research, 2021*
