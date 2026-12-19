@@ -30,7 +30,7 @@ A correct Lean proof can still misrepresent the original question. CovCal calibr
 
 **[Kimina-Prover Preview](https://arxiv.org/abs/2504.11354)** — *Collaborative project, Project Numina / Moonshot AI*  
 [Technical report](https://arxiv.org/abs/2504.11354) · [Code](https://github.com/MoonshotAI/Kimina-Prover-Preview)  
-A large formal reasoning model trained with reinforcement learning that iteratively generates and refines Lean 4 proofs with a structured reasoning pattern, reaching 80.7% on miniF2F (pass@8192) with performance scaling with model size.
+A 72B formal reasoning model trained with reinforcement learning that generates and refines Lean 4 proofs with a structured reasoning pattern. It reaches 80.7% on miniF2F (pass@8192), and performance increases with model size, a scaling trend not previously seen in neural theorem proving.
 
 ## Reinforcement learning and tail-risk evaluation
 
